@@ -48,9 +48,9 @@ All elements in `nums` are equal, so it is already non-decreasing and the entire
 ## Solution
 
 **Language:** C++  
-**Runtime:** 24 ms (beats 79.34%)  
-**Memory:** 190.3 MB (beats 13.28%)  
-**Submitted:** 2026-12-16T19:18:37.045Z  
+**Runtime:** 35 ms (beats 38.11%)  
+**Memory:** 190.1 MB (beats 50.94%)  
+**Submitted:** 2026-12-17T18:54:45.449Z  
 
 ```cpp
 class Solution {
