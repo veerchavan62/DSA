@@ -1,0 +1,1 @@
+class Solution{public:vector<int>lexSmallestNegatedPerm(int n,long long target){long long s=1LL*n*(n+1)/2,d=s-target;if(d<0||d>2*s||d%2)return{};d/=2;vector<int>a;for(int i=n;i>=1;i--){if(i<=d){a.push_back(-i);d-=i;}else a.push_back(i);}sort(a.begin(),a.end());return a;}};
