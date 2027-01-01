@@ -45,8 +45,8 @@ Output: 1
 
 **Language:** C++  
 **Runtime:** 1 ms (beats 58.22%)  
-**Memory:** 8 MB (beats 29.81%)  
-**Submitted:** 2027-01-01T19:05:52.657Z  
+**Memory:** 7.8 MB (beats 67.24%)  
+**Submitted:** 2027-01-01T19:17:51.033Z  
 
 ```cpp
 // The API isBadVersion is defined for you.
@@ -57,21 +57,19 @@ public:
     int firstBadVersion(int n) {
         int left=1;
         int right=n;
-        int ans=-1;
-        while(left<=right)
+        while(left<right)
         {
             int mid=left+(right-left)/2;
             if(isBadVersion(mid))
             {
-                ans=mid;
-                right=mid-1;
+                right=mid;
             }
             else
             left=mid+1;
 
         }
     
-    return ans;
+    return left;
     }
 };
 ```
