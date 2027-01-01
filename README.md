@@ -3,9 +3,9 @@
   <h2>LeetCode Solutions</h2>
   <p>Automated with <a href="https://chromewebstore.google.com/detail/lfichjfhhjffkefegggfocoaamejdlpm"><strong>LeetCommit</strong></a> &bull; Synchronized directly to GitHub</p>
   <p>
-    <img src="https://img.shields.io/badge/Total%20Solved-28-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
+    <img src="https://img.shields.io/badge/Total%20Solved-29-brightgreen?style=flat-square&logo=leetcode" alt="Total Solved" />
     <img src="https://img.shields.io/badge/Streak-3%20Days-orange?style=flat-square&logo=flame" alt="Streak" />
-    <img src="https://img.shields.io/badge/Easy-15-60B5A6?style=flat-square" alt="Easy" />
+    <img src="https://img.shields.io/badge/Easy-16-60B5A6?style=flat-square" alt="Easy" />
     <img src="https://img.shields.io/badge/Medium-12-FFB800?style=flat-square" alt="Medium" />
     <img src="https://img.shields.io/badge/Hard-1-FF2D55?style=flat-square" alt="Hard" />
   </p>
@@ -17,8 +17,8 @@
 
 | Metric | Count |
 | :--- | :--- |
-| **Total Solved** | 28 |
-| **🟢 Easy** | 15 |
+| **Total Solved** | 29 |
+| **🟢 Easy** | 16 |
 | **🟡 Medium** | 12 |
 | **🔴 Hard** | 1 |
 | **🔥 Current Streak** | 3 days |
@@ -28,7 +28,7 @@
 
 | Language | Solutions |
 | :--- | :--- |
-| **C++** | 27 |
+| **C++** | 28 |
 | **unknown** | 1 |
 
 ---
